@@ -387,7 +387,7 @@ Resources:
     Type: AWS::Lambda::Function
     Properties:
       FunctionName: utopia-log-handler
-      Runtime: nodejs22.x
+      Runtime: nodejs24.x
       Architectures: [x86_64]
       Handler: log-handler.handler
       Code: ../lambda  # uploaded by `aws cloudformation package`
